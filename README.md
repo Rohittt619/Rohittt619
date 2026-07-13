@@ -48,5 +48,4 @@ I specialize in extracting, cleaning, and modeling structured and unstructured d
 
 ---
 
-### 📊 My GitHub Stats
-![Rohit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rohittt619&show_icons=true&theme=dark)
+
